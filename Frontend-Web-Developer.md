@@ -1,5 +1,3 @@
-# Frontend Web Developer
-
 Bundlefi, an innovative and rapidly growing marketing and financial services startup, is seeking a skilled and experienced Frontend Web Developer to join our team. As a Frontend Web Developer, you will be responsible for designing and developing visually appealing and responsive websites using technologies such as GraphQL, React, TypeScript, ApolloJS, NextJS, and xState.
 
 ## About Bundlefi:
