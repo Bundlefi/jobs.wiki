@@ -1,5 +1,3 @@
-# Backend Web Developer
-
 Bundlefi, an innovative and rapidly growing marketing and financial services startup, is seeking a skilled and experienced Backend Web Developer to join our team. As a Backend Web Developer, you will be responsible for designing and developing robust and scalable server-side applications using technologies such as Node, TypeScript, GraphQL, MySQL, TypeORM, and Inversify.
 
 ## About Bundlefi:
